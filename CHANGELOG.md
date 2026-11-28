@@ -10,6 +10,9 @@ bump. Additive changes (new `wr_*` entry points) are minor bumps.
 
 ## [Unreleased]
 
+- Check restore points, the Recycle Bin, installed apps, startup items, services,
+  and drivers from a terminal without making changes. Scripts can read the results directly.
+
 ## [0.1.1] — 2026-11-03
 
 ### Added

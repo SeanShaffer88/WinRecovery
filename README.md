@@ -180,3 +180,14 @@ file search).
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
+
+## Command line for scripts and local AI (unreleased)
+
+Build with `cargo build --locked --bin winrecovery-cli`, then run
+`.\target\debug\winrecovery-cli.exe --help` for all commands, or
+`.\target\debug\winrecovery-cli.exe programs` for a read-only query.
+Queries print a single JSON result on standard output. Errors go to standard
+error; exit code 1 means the query failed, and 2 means the command was invalid.
+Creating or deleting restore points and emptying the Recycle Bin are not available through this command. Output may include local paths or program and service names.
+
+Use `plan create-restore-point DESCRIPTION`, `plan delete-restore-point SEQUENCE`, and `plan empty-recycle-bin [DRIVE]` to preview those actions without running them. Plans do not verify permissions or confirm that a target exists.

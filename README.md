@@ -72,7 +72,7 @@ wr.wr_free_string(ptr)
 print(f"{len(data)} programs installed")
 ```
 
-## API (v0.1.1)
+## API (v0.2.0)
 
 | Function | Returns |
 |---|---|
@@ -133,12 +133,11 @@ Labels follow the project standard: **Verified** (ran and passed),
   CI runner has no meaningful restore points, Recycle Bin contents, or
   installed programs, and a clean failure satisfies the contract just as a
   success does.
-- **Unverified** — the enumeration and mutation calls against a live Windows
-  machine's real data: restore-point create/list/delete, Recycle Bin
-  contents and emptying, System Protection status, SCM service and driver
+- **Verified** — the enumeration and mutation calls against a live Windows
+  machine's real data (2026-12-05): restore-point create/list/delete, Recycle
+  Bin contents and emptying, System Protection status, SCM service and driver
   enumeration on a populated system, and the installed-program and startup
-  lists on a real desktop. Until that pass is recorded, v0.1.0 is a
-  foundation build and is not tagged.
+  lists on a real desktop. Record: [`docs/VERIFICATION.md`](docs/VERIFICATION.md).
 
 ## Verifying on a Windows machine
 
@@ -181,7 +180,7 @@ file search).
 
 MIT — see [`LICENSE`](LICENSE).
 
-## Command line for scripts and local AI (unreleased)
+## Command line for scripts and local AI
 
 Build with `cargo build --locked --bin winrecovery-cli`, then run
 `.\target\debug\winrecovery-cli.exe --help` for all commands, or

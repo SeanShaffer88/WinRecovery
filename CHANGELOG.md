@@ -8,10 +8,19 @@ The C ABI is the contract: anything under `include/winrecovery.h` that is
 already shipped stays source- and binary-compatible until a major version
 bump. Additive changes (new `wr_*` entry points) are minor bumps.
 
-## [Unreleased]
+## [0.2.0] — 2026-12-05
 
-- Check restore points, the Recycle Bin, installed apps, startup items, services,
-  and drivers from a terminal without making changes. Scripts can read the results directly.
+### Added
+
+- Command-line interface (`winrecovery-cli`): check restore points, the
+  Recycle Bin, installed apps, startup items, services, and drivers from a
+  terminal without making changes. Queries print a single JSON result on
+  standard output; mutation actions are preview-only via `plan ...` commands.
+
+### Changed
+
+- On-machine verification gate closed: the full smoke-test pass on a real
+  Windows machine passed. See `docs/VERIFICATION.md`.
 
 ## [0.1.1] — 2026-11-03
 

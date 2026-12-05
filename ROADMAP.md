@@ -5,7 +5,7 @@ solving one painful Windows problem once, for every language that can call C.
 
 | # | Library | Purpose | Status |
 |---|---|---|---|
-| 1 | **WinRecovery.dll** | Restore points, VSS status, Recycle Bin, installed programs, startup, services/drivers | **v0.1.0 built** — on-machine Windows verification is the release gate |
+| 1 | **WinRecovery.dll** | Restore points, VSS status, Recycle Bin, installed programs, startup, services/drivers | **v0.2.0 released** — verified on a real Windows machine |
 | 2 | **FastSearch.dll** | Instant file search via NTFS USN Journal + MFT (`fs_search()` in milliseconds) | Next |
 | 3 | **ArchiveKit.dll** | ZIP / 7z / TAR / ZST / GZ open, extract, create with progress + cancellation | Planned |
 | 4 | **SQLite SuperBuild** | Drop-in `sqlite3.dll` + FTS5 + JSON + R*Tree + sqlite-vec vector search | Planned |

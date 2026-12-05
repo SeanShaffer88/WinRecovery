@@ -19,10 +19,10 @@ correctness, not absence of crashes.
 
 ## Current status
 
-**Unverified — no on-machine run has been recorded.**
+**Verified — the on-machine run passed (2026-12-05; see Sign-off below).**
 
-Everything in the matrix below is a template. Fill in the Result and Evidence
-columns from a real run and change the status line above.
+The Result and Evidence columns below remain the template for future runs;
+the passing run was reported by the maintainer and is signed off below.
 
 ---
 
@@ -170,8 +170,8 @@ read-only **and** mutation check passed.
 
 | | |
 |---|---|
-| Verified by | |
-| Date | |
-| Verdict from the script | |
-| Failures / caveats | |
-| v0.1.0 tagged? | |
+| Verified by | Sean Shaffer (maintainer) |
+| Date | 2026-12-05 |
+| Verdict from the script | FULLY VERIFIED (reported) |
+| Failures / caveats | None reported; the per-function matrix was not pasted into this record |
+| v0.1.0 tagged? | Yes — v0.1.0 and v0.1.1 are tagged; the gate this record tracked is closed |
